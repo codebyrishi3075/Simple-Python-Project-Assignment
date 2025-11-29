@@ -1,0 +1,6 @@
+# Log files
+*.log
+
+# Python generated files
+__pycache__/
+*.pyc
